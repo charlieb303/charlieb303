@@ -11,5 +11,5 @@ The code for most of these projects is private. I'm happy to walk through any of
 | **TrustLine Demo** | Live pitch demo for TrustLine: real texts and a real call to judges' phones while a simulated scam plays out on screen | Python, HTML, JavaScript |
 | **[Dialed In](https://charlieb303.github.io/dialed-in/)** | Live website with the best settings for popular console games, sorted by goal (max FPS, best visuals, competitive aim, cinematic) for PS5, PS5 Pro, Xbox Series X\|S and Switch 2, with every value sourced and date-checked | HTML, CSS, JavaScript, Node.js |
 | **What We Forgot** | A 2D game in early development | Unity, C# |
-| **Claymation Fighter** *(working title)* | A claymation-style 2.5D fighting game of slapstick political satire, roasting historical and modern figures from every side, with local versus and planned rollback online play | Godot 4, GDScript |
+| **Smear Campaign** | A claymation-style 2.5D fighting game of slapstick political satire, roasting historical and modern figures from every side, with local versus and planned rollback online play | Godot 4, GDScript |
 | **CharlieTunaBot** | Discord bot with many functions | Python |
