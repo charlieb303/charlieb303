@@ -13,3 +13,4 @@ The code for most of these projects is private. I'm happy to walk through any of
 | **What We Forgot** | A 2D game in early development | Unity, C# |
 | **Smear Campaign** | A claymation-style 2.5D fighting game of slapstick political satire, roasting historical and modern figures from every side, with local versus and planned rollback online play | Godot 4, GDScript |
 | **CharlieTunaBot** | Discord bot with many functions | Python |
+| **CardScanner** | Hands-free trading card scanner for macOS that uses an iPhone as the camera, then automatically crops, straightens and saves the front and back of each card for eBay listings | Python, OpenCV, NumPy |
